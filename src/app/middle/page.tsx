@@ -17,6 +17,11 @@ import { Reveal } from "@/components/reveal";
 
 export const metadata: Metadata = {
   title: "중학교 체험",
+  description:
+    "중학교로 찾아가는 장애인식개선 체험교육. 체험 후 스스로 질문하고 생각하는 프로그램으로 진행합니다.",
+  alternates: {
+    canonical: "/middle",
+  },
 };
 
 // 4. PROGRAM FLOW — 체험 → 관찰 → 질문 → 생각. 초등학교의 '경험하고 이해하고

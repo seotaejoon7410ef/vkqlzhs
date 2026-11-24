@@ -9,6 +9,11 @@ import { ELEMENTARY_ZONES } from "@/components/program-zones";
 
 export const metadata: Metadata = {
   title: "초등학교 체험",
+  description:
+    "초등학교로 찾아가는 장애인식개선 체험교육. 시각·지체·지적장애 공감 체험존과 퀴즈존을 한 교시 안에 모두 체험합니다.",
+  alternates: {
+    canonical: "/elementary",
+  },
 };
 
 // 6. 교육 안내 — 기존 FAQ 페이지에 있던 운영 정보를 이 페이지용으로 재정리

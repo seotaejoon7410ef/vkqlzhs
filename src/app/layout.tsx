@@ -14,13 +14,35 @@ const notoSansKr = Noto_Sans_KR({
   display: "swap",
 });
 
+const SITE_URL = "https://siseonitda.co.kr";
+
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: {
     default: "시선을잇다 | 찾아가는 장애인식개선교육 체험센터",
     template: "%s | 시선을잇다",
   },
   description:
-    "시선을잇다는 초·중학교로 찾아가는 장애인식개선 체험교육을 진행합니다.",
+    "유치원, 초등학교, 중학교로 찾아가는 장애인식개선 체험교육 전문기관 시선을잇다입니다.",
+  alternates: {
+    canonical: "/",
+  },
+  openGraph: {
+    title: "시선을잇다 | 장애인식개선교육 체험센터",
+    description: "전문 체험장비를 활용한 연령별 맞춤형 장애인식개선 체험교육",
+    siteName: "시선을잇다",
+    url: SITE_URL,
+    type: "website",
+    locale: "ko_KR",
+    images: [
+      {
+        url: `${SITE_URL}/og-image.jpg`,
+        width: 1200,
+        height: 630,
+        alt: "시선을잇다 장애인식개선 체험교육 현장",
+      },
+    ],
+  },
   verification: {
     google: "kHTtRI8cbF7zSZRq_bnhaP8yMW5xP-MCU6uGF_tOktk",
     other: {

@@ -6,6 +6,11 @@ import { Reveal } from "@/components/reveal";
 
 export const metadata: Metadata = {
   title: "FAQ",
+  description:
+    "장애인식개선 체험교육 신청 전 자주 묻는 질문을 확인하세요. 준비물, 비용, 출강 지역, 계약 방법을 안내합니다.",
+  alternates: {
+    canonical: "/faq",
+  },
 };
 
 const MAIN_AREAS = ["서울", "경기", "인천", "강원", "충남", "충북"];

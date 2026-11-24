@@ -5,6 +5,11 @@ import { Reveal } from "@/components/reveal";
 
 export const metadata: Metadata = {
   title: "회사소개",
+  description:
+    "학교를 직접 찾아가는 장애인식개선 체험교육 전문기관 시선을잇다의 회사 소개와 교육 철학을 확인하세요.",
+  alternates: {
+    canonical: "/about",
+  },
 };
 
 export default function AboutPage() {

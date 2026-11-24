@@ -4,6 +4,11 @@ import { InquiryForm } from "@/components/inquiry-form";
 
 export const metadata: Metadata = {
   title: "문의하기",
+  description:
+    "장애인식개선 체험교육 프로그램 견적 문의. 지역과 일정을 남겨주시면 1영업일 내로 담당자가 연락드립니다.",
+  alternates: {
+    canonical: "/contact",
+  },
 };
 
 export default function ContactPage() {
