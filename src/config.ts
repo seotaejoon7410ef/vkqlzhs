@@ -1,6 +1,8 @@
 // 안전체험(유치원) 메뉴/페이지를 한 곳에서 켜고 끕니다.
 export const SHOW_KINDERGARTEN = false;
-// 중학교 메뉴를 한 곳에서 켜고 끕니다. 페이지 자체는 남겨두고 메뉴에서만 숨깁니다.
+// 중학교를 사이트맵에 포함할지 한 곳에서 켜고 끕니다. 페이지 자체는 남겨두고
+// 사이트맵에서만 숨깁니다. ("장애인식개선 체험교육" 메뉴는 "초등·중등"
+// 서브메뉴가 항상 /elementary로 안내하므로 이 값과 무관하게 모양이 같습니다.)
 export const SHOW_MIDDLE = false;
 
 type NavLeaf = { href: string; label: string };
@@ -21,20 +23,13 @@ const ALL_NAV_GROUPS: NavGroup[] = [
         ]
       : [],
   },
-  // 중학교가 다시 열릴 때까지는 "장애인식개선 체험교육"을 드롭다운 없이
-  // 초등학교 페이지로 바로 연결되는 단일 메뉴로 둡니다. SHOW_MIDDLE을 다시
-  // true로 켜면 초등학교/중학교 하위 메뉴로 자동 분리됩니다.
-  ...(SHOW_MIDDLE
-    ? [
-        {
-          label: "장애인식개선 체험교육",
-          children: [
-            { href: "/elementary", label: "초등학교" },
-            { href: "/middle", label: "중학교" },
-          ],
-        },
-      ]
-    : [{ href: "/elementary", label: "장애인식개선 체험교육" }]),
+  {
+    label: "장애인식개선 체험교육",
+    children: [
+      { href: "/preschool", label: "유치원" },
+      { href: "/elementary", label: "초등·중등" },
+    ],
+  },
   { href: "/faq", label: "FAQ" },
   { href: "/contact", label: "체험문의" },
 ];

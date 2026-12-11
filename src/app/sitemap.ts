@@ -6,6 +6,7 @@ const BASE_URL = "https://siseonitda.co.kr";
 export default function sitemap(): MetadataRoute.Sitemap {
   const pages = [
     "",
+    "/preschool",
     "/elementary",
     ...(SHOW_MIDDLE ? ["/middle"] : []),
     "/faq",
