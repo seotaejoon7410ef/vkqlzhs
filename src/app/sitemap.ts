@@ -1,12 +1,12 @@
 import type { MetadataRoute } from "next";
-import { SHOW_MIDDLE } from "@/config";
+import { SHOW_MIDDLE, SHOW_PRESCHOOL } from "@/config";
 
 const BASE_URL = "https://siseonitda.co.kr";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const pages = [
     "",
-    "/preschool",
+    ...(SHOW_PRESCHOOL ? ["/preschool"] : []),
     "/elementary",
     ...(SHOW_MIDDLE ? ["/middle"] : []),
     "/faq",
